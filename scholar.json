@@ -2,21 +2,21 @@
   "user": "-XWPfk4AAAAJ",
   "name": "Linzongying 林宗莹",
   "paper_count": 10,
-  "citations_all": 260,
-  "citations_recent": 260,
+  "citations_all": 262,
+  "citations_recent": 262,
   "h_index_all": 6,
   "h_index_recent": 6,
   "i10_index_all": 4,
   "i10_index_recent": 4,
-  "updated_at": "2026-12-18T09:01:26Z",
-  "updated_at_local": "2026-12-18 09:01 UTC",
+  "updated_at": "2026-12-19T08:49:49Z",
+  "updated_at_local": "2026-12-19 08:49 UTC",
   "source": "https://scholar.google.com/citations?user=-XWPfk4AAAAJ&hl=en",
   "provider": "serpapi",
   "articles": [
     {
       "scholar_id": "0EnyYjriUFMC",
       "title": "Prollama: A protein large language model for multi-task protein language processing",
-      "citations": 157
+      "citations": 159
     },
     {
       "scholar_id": "u-x6o8ySG0sC",
