@@ -2,26 +2,26 @@
   "user": "-XWPfk4AAAAJ",
   "name": "Linzongying 林宗莹",
   "paper_count": 10,
-  "citations_all": 262,
-  "citations_recent": 262,
+  "citations_all": 264,
+  "citations_recent": 264,
   "h_index_all": 6,
   "h_index_recent": 6,
   "i10_index_all": 4,
   "i10_index_recent": 4,
-  "updated_at": "2026-12-24T09:43:05Z",
-  "updated_at_local": "2026-12-24 09:43 UTC",
+  "updated_at": "2026-12-25T09:45:04Z",
+  "updated_at_local": "2026-12-25 09:45 UTC",
   "source": "https://scholar.google.com/citations?user=-XWPfk4AAAAJ&hl=en",
   "provider": "serpapi",
   "articles": [
     {
       "scholar_id": "0EnyYjriUFMC",
       "title": "Prollama: A protein large language model for multi-task protein language processing",
-      "citations": 159
+      "citations": 160
     },
     {
       "scholar_id": "u-x6o8ySG0sC",
       "title": "Multi-transsp: Multimodal transformer for survival prediction of nasopharyngeal carcinoma patients",
-      "citations": 57
+      "citations": 58
     },
     {
       "scholar_id": "M3ejUd6NZC8C",
