@@ -2,14 +2,14 @@
   "user": "-XWPfk4AAAAJ",
   "name": "Linzongying 林宗莹",
   "paper_count": 10,
-  "citations_all": 264,
-  "citations_recent": 264,
+  "citations_all": 265,
+  "citations_recent": 265,
   "h_index_all": 6,
   "h_index_recent": 6,
   "i10_index_all": 4,
   "i10_index_recent": 4,
-  "updated_at": "2026-12-26T09:17:46Z",
-  "updated_at_local": "2026-12-26 09:17 UTC",
+  "updated_at": "2026-12-27T09:42:50Z",
+  "updated_at_local": "2026-12-27 09:42 UTC",
   "source": "https://scholar.google.com/citations?user=-XWPfk4AAAAJ&hl=en",
   "provider": "serpapi",
   "articles": [
@@ -44,6 +44,11 @@
       "citations": 6
     },
     {
+      "scholar_id": "8k81kl-MbHgC",
+      "title": "CASA: Class-Agnostic Shared Attributes in Vision-Language Models for Efficient Incremental Object Detection",
+      "citations": 1
+    },
+    {
       "scholar_id": "aqlVkmm33-oC",
       "title": "CaptchaBench: A Modality-Stratified Benchmark Dataset for Evaluating Adversarial Perturbation Against VLM-based CAPTCHA Recognition",
       "citations": null
@@ -56,11 +61,6 @@
     {
       "scholar_id": "YOwf2qJgpHMC",
       "title": "Leveraging Domain Motif Assembler for Multi-objective, Multi-domain and Explainable Molecular Design",
-      "citations": null
-    },
-    {
-      "scholar_id": "8k81kl-MbHgC",
-      "title": "CASA: Class-Agnostic Shared Attributes in Vision-Language Models for Efficient Incremental Object Detection",
       "citations": null
     }
   ]
