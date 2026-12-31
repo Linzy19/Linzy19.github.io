@@ -2,14 +2,14 @@
   "user": "-XWPfk4AAAAJ",
   "name": "Linzongying 林宗莹",
   "paper_count": 10,
-  "citations_all": 266,
-  "citations_recent": 266,
+  "citations_all": 267,
+  "citations_recent": 267,
   "h_index_all": 6,
   "h_index_recent": 6,
   "i10_index_all": 4,
   "i10_index_recent": 4,
-  "updated_at": "2026-12-30T10:10:09Z",
-  "updated_at_local": "2026-12-30 10:10 UTC",
+  "updated_at": "2026-12-31T10:01:13Z",
+  "updated_at_local": "2026-12-31 10:01 UTC",
   "source": "https://scholar.google.com/citations?user=-XWPfk4AAAAJ&hl=en",
   "provider": "serpapi",
   "articles": [
@@ -21,7 +21,7 @@
     {
       "scholar_id": "u-x6o8ySG0sC",
       "title": "Multi-transsp: Multimodal transformer for survival prediction of nasopharyngeal carcinoma patients",
-      "citations": 58
+      "citations": 59
     },
     {
       "scholar_id": "M3ejUd6NZC8C",
